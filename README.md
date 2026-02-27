@@ -20,9 +20,9 @@ A Python automation project that searches for flight deals using the Amadeus API
 - SMTP (email notifications)
 - Environment variables via python-dotenv
 
-## 📦 Project Structure
+##  Project Structure
 flight-search-project/
-
+```
 ├── main.py                  # Orchestrates the workflow
 ├── data_manager.py          # Handles Sheety API interaction
 ├── flight_search.py         # Handles Amadeus API interaction
@@ -30,7 +30,7 @@ flight-search-project/
 ├── notification_manager.py  # Handles SMS and email notifications
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## 🔐 Setup Instructions
